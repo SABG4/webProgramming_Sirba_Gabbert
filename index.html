@@ -19,15 +19,17 @@
     }
 
     main{
-        background-color: aliceblue;
-        margin: 10px;
+        background-color: rgb(237, 225, 115);
+        margin: 50px;
         padding: 30px;
         border-radius:30px;
+        box-shadow:0 2px 4px #636262; 
     }
     
     header{
         background-color: rgb(88, 112, 178);
         padding: 10px 30px;
+        
 
     }
 
@@ -53,7 +55,7 @@
         width: 300px;
         display: flex;
         border-radius: 12px;
-
+        right: 1px;
         justify-content: space-between; /* Schiebt Text nach links und Bild nach rechts */
         align-items: flex-start;        /* Richtet beides ganz oben bündig aus */
         gap: 30px;
@@ -63,15 +65,23 @@
         line-height: 19px;
     }
 
+    
+
+    #hover-btn:hover   { 
+    background: #7590e1;  
+    color: black;
+    }    /* mouse over → yellow */
+
+
 </style>
 
 
 <body>
 
 <header>
-    <h2>My Homepage</h2>
+    <h2 style="color:aliceblue;">My Homepage</h2>
      <!--paragraphs-->
-    <p>this is my first ever webpage for my webprogramming class 🎉👩🏾‍💻</p>
+    <p style="color:aliceblue;">this is my first ever webpage for my webprogramming class 🎉👩🏾‍💻</p>
 </header>
 
 <main>
@@ -85,8 +95,10 @@
 </nav>
 
     <section id="Assignments">
+
         
-        <h3>Assignments:</h3>
+        
+        <h3 style="color:rgb(88, 112, 178);">Assignments:</h3>
         
 
             <p>
@@ -133,7 +145,7 @@
  
 
  <footer>
-    <p>WebProgramming WiSe 2026,
+    <p>WebProgramming WiSe 2026  |  Sirba A. B. Gabbert
 </p>
  </footer>
 </body>
