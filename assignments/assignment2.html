@@ -74,7 +74,8 @@
         }
 
         .hero-content img {
-            display: flex;
+            display: inline-block;
+            position:relative;
             flex-direction: column;
             align-items: center;
             gap: 1rem;
@@ -85,16 +86,26 @@
 
         
         .btn {
-            display: inline-block;
-            background: #892121;
-            color: #ede8e8;
+            display:;
+            background: #a3c1e1;
+            color: #000000;
             padding: 0.75rem 2rem;
-            border-radius: 4px;
-            text-decoration: none;
-            font-weight: 600;
-            margin-top: 0.5rem;
+            position:fixed;
+            bottom: 330px;
+            top: 303px;
+            left: 184px;
+            border-radius: 60px;
+            text-decoration:none;
+            font-weight: 300;
+            font-size: smaller;
+           
+            
         }
-
+        
+        .btn:hover   { 
+        background: #892121;  
+        
+        }   
 
 
         /* ============================================================
@@ -195,7 +206,7 @@
             <div class="hero">
                 <div class="hero-content">
                     <img src="images/harpbottom.JPG" alt="Harpbottom" width=400>
-                    <a href="#" class="btn">A Button</a>
+                    <a href="subpage.html" class="btn">About</a>
                 </div>
             </div>
        </section>
