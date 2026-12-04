@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Flexbox layout scenarios — a template showing different use cases">
+    <title>Flexbox — Layout Scenarios</title>
+    <link href="../css/main.css" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color: #333;
+            line-height: 1.6;
+            background:#dfdac1;
+        }
+
+        header {
+            background: #a3c1e1;
+            
+        }
+
+        .wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .brand {
+            color: #892121;
+            font-size: 2rem;
+
+        }
+        /* ============================================================
+                   SCENARIO 1 — MENU / NAVIGATION BAR
+
+                   flex-direction: row (default)
+                   justify-content: space-between
+                   align-items: center
+                   nested flex container for the link list
+        ============================================================ */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid #090909;
+        }
+
+
+        /* ============================================================
+                   CENTERED HERO / SPLASH
+
+                   place-items: center  (centers on both axes)
+                   flex-direction: column  (stack heading, text, button)
+         ============================================================ */
+        
+         .img-placeholder {
+            width: 100%;
+            aspect-ratio: 4 / 3; /* maintains a 4:3 ratio */
+            background: #d9d9d9;
+        }
+        
+         .hero {
+            display: flex;
+            place-items: center;
+            min-height: 40vh;
+            text-align: center;
+        }
+
+        .hero-content img {
+            display: inline-block;
+            position:relative;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            width: 70%;
+            margin-top: 10%;
+            margin-bottom: 0rem;
+            opacity: 0.6;
+        }
+
+        .btn {
+            display:flex;
+            position:absolute ;
+            bottom: 270px;
+            padding: 2px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 1rem;
+            margin: 4px 2px;
+            height: 0.1px;
+            width:20rem;
+            border-radius: 50px;
+            font-weight: 300;
+            transform:rotate(90deg);
+           
+            
+        }
+        
+        .btn-about {
+            background:  #892121;
+            color: #000000;
+            right:230px;
+        
+        }
+        .btn-empty {
+            display:flex;
+            background: #c3bd98;
+            color: #000000;
+            right:210px;
+    
+        }
+
+         .btn-empty2 {
+            display:flex;
+            background: #c3bd98;
+            color: #000000;
+            right:190px;
+            
+        }
+
+        .btn-references {
+            display:flex;
+            background: #0b0b0a;
+            color: #000000;
+
+            right:170px;
+        
+        }
+
+        .btn-empty3 {
+            display:flex;
+            background: #c3bd98;
+            color: #000000;
+
+            right:150px;
+        
+        }
+        
+        .btn-gallery {
+            display:flex;
+            background: #c3bd98;
+            color: #000000;
+
+            right:130px;
+        
+        }
+
+        .btn-empty4 {
+            display:flex;
+            background: #c3bd98;
+            color: #000000;
+
+            right:110px;
+        
+        }
+
+        .btn-contact {
+            display:flex;
+            background: #892121;
+            color: #000000;
+
+            right:90px;
+        
+        }
+        .btn:hover   { 
+        background: #a3c1e1;  
+        
+        }   
+
+
+
+        /* ============================================================
+                 FOOTER 
+        ============================================================ */
+        .footer-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30%;
+            padding: 1.2rem 0;
+            border-top: 1px solid #c5bfb3;
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        /* ============================================================
+                   SECTION STYLES  (just for spacing)
+        ============================================================ */
+
+        section {
+            padding: 3rem 0;
+        }
+
+        section h2 {
+            font-size: 1.6rem;
+            margin-bottom: 0.25rem;
+        }
+
+
+
+        .section-sub {
+            color: #888;
+            margin-bottom: 1.5rem;
+        }
+
+        /* ============================================================
+                   RESPONSIVE OVERRIDES
+                   On narrow screens, collapse multi-column layouts
+                   and shrink font sizes.
+       ============================================================ */
+
+        @media (max-width: 640px) {
+            .text-image-row {
+                flex-direction: column;
+            }
+
+            .gallery-item {
+                /* full width on mobile */
+                flex: 0 0 100%; 
+                
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+           
+        
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================================================================
+           SCENARIO 1: MENU / NAVIGATION BAR
+           A horizontal menu with the brand on the left and links on the
+           right. A classic flexbox row with space-between.
+
+           Properties used:
+           - display: flex
+           - justify-content: space-between
+           - align-items: center
+           - gap
+   ================================================================ -->
+    <header class="wrapper">
+        <span class="scenario-label"></span>
+        <nav class="navbar">
+            <strong class="brand">Sirba Anita Barite | Harfe</strong>
+            
+        </nav>
+    </header>
+
+    <main class="wrapper">
+
+        <!-- ============================================================
+               SCENARIO 2: CENTERED HERO
+               A full-width splash section where everything is centered
+               both horizontally and vertically. Common for landing pages.
+
+               Properties used:
+               - display: flex
+               - place-items: center
+               - flex-direction: column  (on the inner wrapper)
+       ============================================================ -->
+        <section>
+            
+            <div class="hero">
+                <div class="hero-content">
+                    <img src="images/harpbottom.JPG" alt="Harpbottom" width=400>
+                    <a href="subpage.html" class="btn btn-about">About</a>
+                    <a href="subpage.html" class="btn btn-empty"></a>
+                    <a href="subpage.html" class="btn btn-empty2"></a>
+                    <a href="subpage.html" class="btn btn-references">References</a>
+                    <a href="subpage.html" class="btn btn-empty3"></a>
+                    <a href="subpage.html" class="btn btn-gallery">Gallery</a>
+                    <a href="subpage.html" class="btn btn-empty4"></a>
+                    <a href="subpage.html" class="btn btn-contact">Contact</a>
+                    
+                </div>
+            </div>
+       </section>
+
+
+    </main>
+
+    <!-- ================================================================
+           SCENARIO 7: FOOTER
+           A footer with copyright
+    ================================================================ -->
+    <footer class="wrapper">
+        
+        <div class="footer-content">
+            <span>&copy; 2026 Sirba A.B. Gabbert</span>
+        </div>
+    </footer>
+
+</body>
+</html>

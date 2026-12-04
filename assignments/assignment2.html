@@ -59,15 +59,9 @@
                    place-items: center  (centers on both axes)
                    flex-direction: column  (stack heading, text, button)
          ============================================================ */
-        
-         .img-placeholder {
-            width: 100%;
-            aspect-ratio: 4 / 3; /* maintains a 4:3 ratio */
-            background: #d9d9d9;
-        }
+    
         
          .hero {
-            display: flex;
             place-items: center;
             min-height: 40vh;
             text-align: center;
@@ -86,24 +80,22 @@
 
         
         .btn {
-            display:inline-block;
+            display:flex;
             background: #a3c1e1;
             color: #000000;
             position:absolute;
-            bottom: 246px;
-            left: 354px;
+            bottom: 270px;
             padding: 20px;
-            text-align:center;
+            text-align: center;
             text-decoration: none;
             font-size: 16px;
             margin: 4px 2px;
-            
-            height: 106px;
-            width: 106px;
+            height: 100px;
+            width:100px;
+            left: 370px;
             border-radius: 50px;
             font-weight: 300;
             font-size: smaller;
-            
 
            
             
@@ -212,7 +204,7 @@
             
             <div class="hero">
                 <div class="hero-content">
-                    <img src="images/harpbottom.JPG" alt="Harpbottom" width=400>
+                    <img src="images/harpbottom.JPG" alt="Harpbottom" >
                     <a href="subpage.html" class="btn">About</a>
                 </div>
             </div>
