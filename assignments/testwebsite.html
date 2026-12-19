@@ -15,14 +15,14 @@
 
         body {
             font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-            color: #333;
+            color: #000000;
             line-height: 1.6;
             background:#dfdac1;
         }
 
         header {
-            background: #a3c1e1;
-            
+            background: #c3bd98;
+            font-family:Georgia, 'Times New Roman', Times, serif;
         }
 
         .wrapper {
@@ -49,7 +49,7 @@
             justify-content: center;
             align-items: center;
             padding: 1.25rem 0;
-            border-bottom: 1px solid #090909;
+            border-bottom: 1px solid #a39d7f;
         }
 
 
@@ -88,7 +88,7 @@
         .btn {
             display:flex;
             position:absolute ;
-            bottom: 270px;
+            bottom: 350px;
             padding: 2px;
             text-align: center;
             text-decoration: none;
@@ -102,7 +102,51 @@
            
             
         }
-        
+        /* Zweite Reihe direkt daneben (weiter links) */
+        .btn-about-2 {
+    background: #892121;
+    color: #000000;
+    right: 370px;
+        }
+
+        .btn-empty-2 {
+    background: #c3bd98;
+    color: #000000;
+    right: 350px;
+        }
+
+        .btn-empty2-2 {
+         background: #c3bd98;
+        color: #000000;
+        right: 330px;
+        }
+
+        .btn-references-2 {
+        background: #0b0b0a;
+        color: #000000;
+        right: 310px;
+        }
+
+        .btn-empty3-2 {
+        background: #c3bd98;
+        color: #000000;
+        right: 290px;
+        }
+
+        .btn-gallery-2 {
+        background: #c3bd98;
+        color: #000000;
+        right: 270px;
+        }
+
+        .btn-empty4-2 {
+            background: #c3bd98;
+            color: #000000;
+            right: 250px;
+        }
+
+
+
         .btn-about {
             background:  #892121;
             color: #000000;
@@ -169,6 +213,51 @@
             right:90px;
         
         }
+        
+
+        .btn-empty-3 {
+            background: #c3bd98;
+            color: #000000;
+            right: 70px;
+        }
+
+        .btn-empty2-3 {
+            background: #c3bd98;
+            color: #000000;
+            right: 50px;
+        }
+
+        .btn-references-3 {
+            background: #0b0b0a;
+            color: #000000;
+            right: 30px;
+        }
+
+        .btn-empty3-3 {
+            background: #c3bd98;
+            color: #000000;
+            right: 10px;
+        }
+
+        .btn-gallery-3 {
+            background: #c3bd98;
+            color: #000000;
+            right: -10px;
+        }
+
+        .btn-empty4-3 {
+            background: #c3bd98;
+            color: #000000;
+            right: -30px;
+        }
+
+        .btn-contact-3 {
+            background: #892121;
+            color: #000000;
+            right: -50px;
+        }
+
+
         .btn:hover   { 
         background: #a3c1e1;  
         
@@ -273,7 +362,7 @@
             
             <div class="hero">
                 <div class="hero-content">
-                    <img src="images/harpbottom.JPG" alt="Harpbottom" width=400>
+                   
                     <a href="subpage.html" class="btn btn-about">About</a>
                     <a href="subpage.html" class="btn btn-empty"></a>
                     <a href="subpage.html" class="btn btn-empty2"></a>
@@ -282,7 +371,26 @@
                     <a href="subpage.html" class="btn btn-gallery">Gallery</a>
                     <a href="subpage.html" class="btn btn-empty4"></a>
                     <a href="subpage.html" class="btn btn-contact">Contact</a>
+
+                                    <!-- Zweite Reihe direkt daneben -->
+                    <a href="#about2" class="btn btn-about-2"></a>
+                    <div class="btn btn-empty-2"></div>
+                    <div class="btn btn-empty2-2"></div>
+                    <a href="#references2" class="btn btn-references-2"></a>
+                    <div class="btn btn-empty3-2"></div>
+                    <a href="#gallery2" class="btn btn-gallery-2"></a>
+                    <div class="btn btn-empty4-2"></div>
                     
+                    <!-- Rechte Reihe (-3) -->
+                    <a href="#about3" class="btn btn-about-3"></a>
+                    <div class="btn btn-empty-3"></div>
+                    <div class="btn btn-empty2-3"></div>
+                    <a href="#references3" class="btn btn-references-3"></a>
+                    <div class="btn btn-empty3-3"></div>
+                    <a href="#gallery3" class="btn btn-gallery-3"></a>
+                    <div class="btn btn-empty4-3"></div>
+                    <a href="#contact3" class="btn btn-contact-3"></a>
+
                 </div>
             </div>
        </section>
