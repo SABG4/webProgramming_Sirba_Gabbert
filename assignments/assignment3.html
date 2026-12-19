@@ -84,15 +84,23 @@
          .hero {
             display: flex;
             place-items: center;
-            min-height: 40vh;
+            align-items: center;
+            min-height: 60vh;
         
         }
+
+        .hero-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 17px;
+            width:100%
+        }
+
 
         .hero-content img {
             display: inline-block;
             position:relative;
-            flex-direction: column;
-            align-items: center;
             gap: 1rem;
             width: 70%;
             margin-top: 10%;
@@ -104,62 +112,51 @@
             display:inline-flex;
             align-items: center;
             justify-content: center;
-            position:fixed ;
-            bottom: 50vh;
+            width: 3px;
             padding: 2px;
             text-decoration: none;
             font-size: 1rem;            
-            width:clamp(12rem, 45vw, 32rem);
-            height: 3px;
+            height:clamp(12rem, 45vw, 32rem);
             border-radius: 50px;
             font-weight: 500;
-            align-items:start;
-            transform:translateX(-50px) rotate(90deg);
             cursor: none;
-
+            writing-mode: vertical-lr;
             
             
         }
         .btn-about-2 {
     background: #892121;
     color: #000000;
-    right: 370px;
         }
 
         .btn-empty-2 {
     background: #c3bd98;
     color: #000000;
-    right: 350px;
         }
 
         .btn-empty2-2 {
          background: #c3bd98;
         color: #000000;
-        right: 330px;
         }
 
         .btn-references-2 {
         background: #0b0b0a;
         color: #000000;
-        right: 310px;
         }
 
         .btn-empty3-2 {
         background: #c3bd98;
         color: #000000;
-        right: 290px;
         }
 
         .btn-gallery-2 {
         background: #c3bd98;
         color: #000000;
-        right: 270px;
         }
 
         .btn-empty4-2 {
             background: #c3bd98;
             color: #000000;
-            right: 250px;
         }
 
 
@@ -167,14 +164,12 @@
         .btn-about {
             background:  #892121;
             color: #000000;
-            right:230px;
         
         }
         .btn-empty {
             display:flex;
             background: #c3bd98;
             color: #000000;
-            right:210px;
     
         }
 
@@ -182,7 +177,6 @@
             display:flex;
             background: #c3bd98;
             color: #000000;
-            right:190px;
             
         }
 
@@ -191,7 +185,6 @@
             background: #0b0b0a;
             color: #000000;
 
-            right:170px;
         
         }
 
@@ -200,7 +193,7 @@
             background: #c3bd98;
             color: #000000;
 
-            right:150px;
+        
         
         }
         
@@ -209,7 +202,6 @@
             background: #c3bd98;
             color: #000000;
 
-            right:130px;
         
         }
 
@@ -218,7 +210,6 @@
             background: #c3bd98;
             color: #000000;
 
-            right:110px;
         
         }
 
@@ -227,7 +218,6 @@
             background: #892121;
             color: #000000;
 
-            right:90px;
         
         }
         
@@ -235,43 +225,37 @@
         .btn-empty-3 {
             background: #c3bd98;
             color: #000000;
-            right: 70px;
         }
 
         .btn-empty2-3 {
             background: #c3bd98;
             color: #000000;
-            right: 50px;
         }
 
         .btn-references-3 {
             background: #0b0b0a;
             color: #000000;
-            right: 30px;
         }
 
         .btn-empty3-3 {
             background: #c3bd98;
             color: #000000;
-            right: 10px;
+            
         }
 
         .btn-gallery-3 {
             background: #c3bd98;
             color: #000000;
-            right: -10px;
         }
 
         .btn-empty4-3 {
             background: #c3bd98;
             color: #000000;
-            right: -30px;
         }
 
         .btn-contact-3 {
             background: #892121;
             color: #000000;
-            right: -50px;
         }
 
 
@@ -395,15 +379,7 @@
             
             <div class="hero">
                 <div class="hero-content">
-                   <!-- middle octave of harp strings-->
-                    <a href="subpage_about.html" class="btn btn-about">About</a>
-                    <a href="audio/Improvization.mp3"class="btn btn-empty"></a>
-                    <a href="images/IMG_0409.mp4" class= "btn btn-empty2"></a>
-                    <a href="subpage_references.html" class="btn btn-references">References</a>
-                    <a  class="btn btn-empty3"></a>
-                    <a href="subpage_gallery.html" class="btn btn-gallery">Gallery</a>
-                    <a class="btn btn-empty4"></a>
-                    <a href="subpage_contact.html" class="btn btn-contact">Contact</a>
+                  
 
                      <!-- left row of harp strings-->
                     <div class="btn btn-about-2"></div>
@@ -414,6 +390,16 @@
                     <div class="btn btn-gallery-2"></div>
                     <div class="btn btn-empty4-2"></div>
                     
+                     <!-- middle octave of harp strings-->
+                     <a href="subpage_about.html" class="btn btn-about">About</a>
+                     <a href="audio/Improvization.mp3"class="btn btn-empty"></a>
+                     <a href="images/IMG_0409.mp4" class= "btn btn-empty2"></a>
+                     <a href="subpage_references.html" class="btn btn-references">References</a>
+                     <a  class="btn btn-empty3"></a>
+                     <a href="subpage_gallery.html" class="btn btn-gallery">Gallery</a>
+                     <a class="btn btn-empty4"></a>
+                     <a href="subpage_contact.html" class="btn btn-contact">Contact</a>
+                     
                     <!-- right row of harp strings-->
                     <div class="btn btn-about-3"></div>
                     <div class="btn btn-empty-3"></div>
