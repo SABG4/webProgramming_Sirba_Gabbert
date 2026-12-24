@@ -9,18 +9,23 @@
     <style>
 body {
     background-color: rgb(220, 185, 32);
-font-family: 'Courier New', Courier, monospace;}
+font-family: 'Courier New', Courier, monospace;
+text-align: center ;
+}
 
 header{
     background-color: rgb(209, 161, 14);
     border-radius: 80px;
-    box-shadow:cadetblue ;
+    box-shadow:0 10px 25px rgba(169, 130, 22, 0.35); ;
     display: flex;
     flex-direction: column; /* Damit Audio und Text untereinander stehen */
     justify-content: center; /* Horizontal zentrieren */
     align-items: center;  
-    gap: -20px;
-
+    text-align: center;
+    gap: 8px;
+    overflow:hidden;
+    font-size: 90%;
+    
    
 }
 
@@ -30,10 +35,20 @@ main {
     flex-direction: column; /* Damit Audio und Text untereinander stehen */
     justify-content: center; /* Horizontal zentrieren */
     align-items: center;     /* Vertikal zentrieren */
-    gap: 70px;               /* Abstand zwischen Audio und Text */
+    gap: 100px;               /* Abstand zwischen Audio und Text */
     margin-top: 100px;
 }
 
+.audio-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px; /* Kleiner Abstand zwischen Audio und Text */
+}
+
+p{
+    gap: 0px;
+}
 
 
 .boxes {
@@ -60,8 +75,7 @@ img {
     box-shadow: black;
     margin-top: -4%;
 }
-        
-
+    
 
     </style>
 </head>
@@ -69,19 +83,97 @@ img {
     <header> 
         <h1> Musik für Mama</h1> 
         
-            <p> wenn du mal ein bisschen Entspannungsharfenmusik brauchst </p>
+            <p> ✨wenn du mal ein bisschen Entspannungsharfenmusik brauchst✨ </p>
     </header>
 
     <main>
 
         <img src="images/harpsmallsirba.jpg" alt="harfe kleine sirba" width="190">
 
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Nightingale- Butterfly.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>"Butterfly"</p>
+        </div>
+
+        <div class="audio-text" >
+            <audio controls>
+              <source src="audio/Flamenco del Norte.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>💃🏾⬆️</p>
+        </div>
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Blaue Diamanten.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>🔵💎</p>
+        </div>
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Rotenburg.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>🔴🏰</p>
+        </div>
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Hatte Zeiten.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>Harte Zeiten</p>
+        </div>
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Tomorrow_s Song.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>Tomorrow's Song</p>
+        </div>
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Maria durch einen Dornwald ging.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>Maria durch ein Dornwald ging</p>
+        </div>
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Stille Nacht eine Strophe.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>Stille Nacht</p>
+        </div>
+
+        <div class="audio-text">
+            <audio controls>
+              <source src="audio/Star of Bethlehem - Sneak Peak.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <p>Überraschung 😁🌟</p>
+        </div>
+
+
+        <div class="audio-text">
         <audio controls>
             <source src="audio/Improvization.mp3" type="audio/mpeg">
             Your browser does not support the audio tag.
           </audio>
           <p>Improvisation: Harfe & Cello (mit Jann für dieses eine Filmprojekt, was wir mal gemacht haben)</p>
+        </div>
+
         
+        <h3>habe dich lieb <3</h3>
 
     </main>
 
