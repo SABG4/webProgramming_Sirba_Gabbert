@@ -3,190 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MusikfürMama </title>
-    <link rel="icon" type="image/png" sizes="32x32" href="images/">
+    <title>Musik für Mama</title>
 
     <style>
-body {
-    background-color: rgb(220, 185, 32);
-font-family: 'Courier New', Courier, monospace;
-text-align: center ;
-}
-
-header{
-    background-color: rgb(209, 161, 14);
-    border-radius: 80px;
-    box-shadow:0 10px 25px rgba(169, 130, 22, 0.35); ;
+body{
+    background-color:rgb(220, 185, 32) ;
     display: flex;
-    flex-direction: column; /* Damit Audio und Text untereinander stehen */
-    justify-content: center; /* Horizontal zentrieren */
-    align-items: center;  
-    text-align: center;
-    gap: 8px;
-    overflow:hidden;
-    font-size: 90%;
-    font-family:cursive;
-    
-   
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center; 
+    margin-top: 30%;
 }
 
 
-main {
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+.bounce-box {
+    width: 100px;
+    height: 100px;
+    background: rgb(131, 37, 37);
+    margin-top: 1rem;
+    animation: bounce 1s infinite; /* apply the bounce animation */
+    border-radius: 50px;
     display: flex;
-    flex-direction: column; /* Damit Audio und Text untereinander stehen */
-    justify-content: center; /* Horizontal zentrieren */
-    align-items: center;     /* Vertikal zentrieren */
-    gap: 100px;               /* Abstand zwischen Audio und Text */
-    margin-top: 100px;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center; 
+
 }
-
-.audio-text {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px; /* Kleiner Abstand zwischen Audio und Text */
-}
-
-p{
-    gap: 0px;
-}
-
-
-.boxes {
-        display: flex;
-        justify-content: center;
-        gap: 30px;
-        flex-wrap: wrap;
-
-    }
-
-.footer-content {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin-top: 20%;
-            padding: 1.2rem 0;
-            border-top: 1px solid #bb8416;
-            font-size: 0.85rem;
-            color:#b48517
-        }
-
-img {
-    border-radius:350px;
-    box-shadow: black;
-    margin-top: -4%;
-}
-    
-
     </style>
 </head>
 <body>
-    <header> 
-        <h1> Musik für Mama</h1> 
-        
-            <p> ✨wenn du mal ein bisschen Entspannungsharfenmusik brauchst✨ </p>
-    </header>
-
     <main>
 
-        <img src="images/harpsmallsirba.jpg" alt="harfe kleine sirba" width="190">
 
+<div class="bounce-box">
+    <a href="https://sabg4.github.io/webProgramming_Sirba_Gabbert/assignments/weihnachtsgeschenk_mama.html">🎶</a>
+    
 
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Nightingale- Butterfly.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>"Butterfly"</p>
-        </div>
-
-        <div class="audio-text" >
-            <audio controls>
-              <source src="audio/Flamenco del Norte.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>💃🏾⬆️</p>
-        </div>
-
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Blaue Diamanten.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>🔵💎</p>
-        </div>
-
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Rotenburg.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>🔴🏰</p>
-        </div>
-
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Hatte Zeiten.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>Harte Zeiten</p>
-        </div>
-
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Tomorrow_s Song.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>Tomorrow's Song</p>
-        </div>
-
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Maria durch einen Dornwald ging.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>Maria durch ein Dornwald ging</p>
-        </div>
-
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Stille Nacht eine Strophe.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>🤫🌙</p>
-        </div>
-
-        <div class="audio-text">
-            <audio controls>
-              <source src="audio/Star of Bethlehem - Sneak Peak.mp3" type="audio/mpeg">
-              Your browser does not support the audio tag.
-            </audio>
-            <p>Überraschung 😁🌟 (sneak-peak)</p>
-        </div>
-
-
-        <div class="audio-text">
-        <audio controls>
-            <source src="audio/Improvization.mp3" type="audio/mpeg">
-            Your browser does not support the audio tag.
-          </audio>
-          <p>Improvisation: Harfe & Cello (mit Jann für dieses eine Filmprojekt, was wir mal gemacht haben)</p>
-        </div>
-
-        
-        <h3>habe dich lieb <3</h3>
+</div>
 
     </main>
-
-
-    <footer>
-        <footer class="wrapper">
-        
-            <div class="footer-content">
-                <span></span> 2026 • von Sirba für Mama </span>
-            </div>
-        </footer>
-    </footer>
-    
 </body>
 </html>
